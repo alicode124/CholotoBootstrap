@@ -1,0 +1,38 @@
+.navbar-brand{
+    width: 100px;
+    height: 50px;
+}
+.navbar-brand img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.carousel-inner img {
+    height: 400px; /* yahan apni desired height daalein */
+    object-fit: cover; /* image ko container ke andar properly cover karne ke liye */
+    width: 100%; /* width hamesha full container ke liye */
+}
+.card-image {
+    height: 600px; /* yahan apni desired height daalein */
+    object-fit: cover; /* image ko container ke andar properly cover karne ke liye */
+}
+.card-image img {
+    width: 100%; /* width hamesha full container ke liye */
+    height: 100%; /* height bhi container ke liye */
+    object-fit: cover; /* image ko container ke andar properly cover karne ke liye */
+}
+.background-custom-image-id-0581{
+    background: url('asset/land-o-lakes-inc--NwK3jWezuI-unsplash.jpg') no-repeat center center;
+    background-size: cover;   /* image full cover kare */
+    min-height: 500px;        /* height zaroori hai */
+    position: relative;
+}
+.background-custom-image-id-0581-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
